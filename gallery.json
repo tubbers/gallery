@@ -1572,5 +1572,18 @@
   "constellation": "Triangulum",
   "discovered_by": "Charles Messier, 1764",
   "near_new_moon": true
+ },
+ {
+  "label": "NGC 1360 Robin's Egg Nebula",
+  "name": "NGC 1360 (Robin’s Egg Nebula)",
+  "blurb": "The Robin’s Egg Nebula is a cloud of gas in the southern constellation of Fornax, about 1,400 light-years away. It’s called a planetary nebula because objects like this looked like little planetary discs through early telescopes, not because planets formed it. The gas was shed by a dying star, and glowing oxygen gives the oval its blue-green colour.\n\nLook beyond the bright shell for the little red knots at lower right and the much fainter ones at upper left. Inside the shell, the bright point near the centre hides a pair of stars that orbit each other roughly every five months. The twelve hours of exposure reveal both the mottled texture inside the oval and the faint knots beyond it.",
+  "type": "Planetary Nebula",
+  "code": "NGC 1360",
+  "constellation": "Fornax",
+  "hours": 12,
+  "captured": "2026-09",
+  "distance_ly": "1,400",
+  "distance_note": "About 421 parsecs (Miszalski et al. 2018); estimates vary.",
+  "discovered_by": "Recorded by Friedrich Winnecke, 1868; independently seen by other observers."
  }
 ]

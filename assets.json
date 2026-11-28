@@ -501,6 +501,9 @@
    "credit": "Unknown author · Public domain, via Wikimedia Commons",
    "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Williamina_Paton_Stevens_Fleming_circa_1890s.jpg"
+  },
+  "Friedrich Winnecke": {
+   "wiki": "https://en.wikipedia.org/wiki/Friedrich_August_Theodor_Winnecke"
   }
  },
  "scopes": {
@@ -3287,6 +3290,34 @@
      },
      {
       "file": "audio/ngc1433_askar91f_04_scope.mp3",
+      "show": "scope"
+     }
+    ]
+   }
+  },
+  "NGC 1360 Robin's Egg Nebula": {
+   "constellation": "Fornax",
+   "person": "Friedrich Winnecke",
+   "year": 1868,
+   "narration": {
+    "image_id": "ngc1360_robins_egg",
+    "voice": "Google TTS en-AU-Chirp3-HD-Callirrhoe",
+    "parts": [
+     {
+      "file": "audio/ngc1360_robins_egg_01_intro.mp3",
+      "show": "constellation"
+     },
+     {
+      "file": "audio/ngc1360_robins_egg_02_discoverer.mp3",
+      "show": "discoverer"
+     },
+     {
+      "file": "audio/ngc1360_robins_egg_03_science.mp3",
+      "show": "moon",
+      "hold_s": 4
+     },
+     {
+      "file": "audio/ngc1360_robins_egg_04_scope.mp3",
       "show": "scope"
      }
     ]
