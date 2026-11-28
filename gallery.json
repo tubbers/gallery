@@ -11,6 +11,7 @@
   "blurb": "NGC 55 is a nearby galaxy in Sculptor, turned almost edge-on to us. Seen from this angle, it stretches across the frame like a narrow, uneven streak instead of showing the familiar face of a spiral galaxy. The darker cuts are clouds of dust against the brighter disc.\n\nThe patches of light along the streak give it the nickname “string of pearls”. They are clouds of hydrogen lit by groups of young stars. Their uneven spacing makes it easy to see how patchy star formation can be: even within one galaxy, some neighbourhoods are far busier than others.",
   "type": "",
   "label": "NGC 55 Whale / Pearls",
+  "last_capture": "2026-08-13",
   "distance_ly": "6,200,000",
   "distance_note": "Tip of the red giant branch; Karachentsev et al. 2003",
   "constellation": "Sculptor",
@@ -19,6 +20,7 @@
  },
  {
   "label": "HD 3680",
+  "last_capture": "2026-09-17",
   "scope": "200PDS",
   "camera": "ASI585MC",
   "filters": "None (unfiltered broadband)",
@@ -44,6 +46,7 @@
   "blurb": "We see the Sculptor Galaxy at a steep angle, so its disc looks like a bright blade threaded with dark dust. The dark bands are not gaps in the galaxy; they are places where dust blocks the starlight behind it. The crowded centre is also going through a burst of star formation.\n\nThe most massive of those young stars live fast. Their winds, and the explosions that end their lives, push gas away from the centre. Astronomers can trace that outflow beyond the disc. The calm-looking outline in this photograph hides a galaxy reshaping its own supply of star-making material.",
   "type": "",
   "label": "NGC 253 Sculptor Galaxy",
+  "last_capture": "2026-09-20",
   "distance_ly": "11,400,000",
   "distance_note": "Tip of the red giant branch; Radburn-Smith et al. 2011",
   "constellation": "Sculptor",
@@ -52,6 +55,7 @@
  },
  {
   "label": "NGC 253 Sculptor (wide field)",
+  "last_capture": "2026-08-13",
   "_check": [
    "captures had no RedCat 61+ASI2600MC row for this target — hours may include other rigs"
   ],
@@ -72,6 +76,7 @@
  },
  {
   "label": "NGC 292 Small Magellanic Cloud",
+  "last_capture": "2025-11-19",
   "blurb": "The Small Magellanic Cloud is a dwarf galaxy and one of the Milky Way's prominent neighbours in the southern sky. Its irregular outline is a contrast to the tidy arms of a spiral galaxy. Gravity from its encounters with the Large Magellanic Cloud and the Milky Way has helped shape it.\n\nThe cloud also has fewer heavy elements than the Milky Way, giving astronomers a nearby place to study how stars form in a different chemical environment. Within the broad glow, bright knots trace pockets of recent star formation, while diffuse light comes from many stars blending together at this distance.",
   "scope": "RedCat 51",
   "camera": "ASI1600MM",
@@ -94,6 +99,7 @@
  },
  {
   "label": "NGC 346 (SMC)",
+  "last_capture": "2025-11-09",
   "_check": [
    "image rescaled 1.51x from native, so the rig match is less certain"
   ],
@@ -120,6 +126,7 @@
  },
  {
   "label": "NGC 460 (N84)",
+  "last_capture": "2026-10-23",
   "name": "NGC 460 (N84) — Glowing Gas and Young Stars in the Small Magellanic Cloud",
   "blurb": "NGC 460 is an open cluster wrapped in glowing hydrogen gas in the Small Magellanic Cloud, a dwarf galaxy about 200,000 light-years away in the constellation Tucana. Its nebula carries the Henize catalogue number N84, and it sits next to its neighbour NGC 456 in the N83-84-85 complex, a region of linked clusters and nebulae that is home to several rare O-type stars, the hottest and most massive normal stars there are. The stars here are only one to ten million years old. Their radiation ionises the surrounding hydrogen so it glows, while their winds and radiation blow the gas into bubbles and shells, and that compression can set off a new round of star formation. The Small Magellanic Cloud also has fewer heavy elements than the Milky Way, so it is a close-up look at star formation under conditions more like those of the early universe.",
   "type": "Emission Nebula",
@@ -165,6 +172,7 @@
   "blurb": "At first, NGC 474 looks like a smooth, oval galaxy. Look again outside the bright core and you can make out a series of pale arcs, like ripples spreading away from the centre. These shells are made of stars rather than gas. They are among the clearest clues that the galaxy has absorbed smaller neighbours.\n\nAs a smaller galaxy is pulled apart, its stars keep moving on related paths. They can bunch up where they slow near the far ends of their orbits, making the shells stand out. The faint edges are a record of past mergers that the bright centre alone would not reveal.",
   "type": "",
   "label": "NGC 474 Shell Galaxy",
+  "last_capture": "2026-09-12",
   "distance_ly": "100,000,000",
   "distance_note": "Surface brightness fluctuation; ~32 Mpc. Estimates range 95-110 Mly",
   "constellation": "Pisces",
@@ -173,6 +181,7 @@
  },
  {
   "label": "Comet 220P McNaught",
+  "last_capture": "2026-08-23",
   "blurb": "220P/McNaught is a short-period comet discovered by Robert McNaught at Siding Spring in New South Wales. Its solid nucleus is small compared with the surrounding coma, the diffuse cloud that forms when sunlight warms the ice and gas escapes, carrying dust with it.\n\nA green tint in a comet's coma can come from carbon molecules fluorescing in sunlight. Look for the change from a bright centre to a softer envelope, rather than expecting the nucleus itself to be resolved. Unlike the stars behind it, a comet can noticeably change position from one night to the next as it moves around the Sun.",
   "scope": "200PDS",
   "camera": "ASI585MC",
@@ -188,6 +197,7 @@
  },
  {
   "label": "NGC 1365 Great Barred Spiral",
+  "last_capture": "2025-10-18",
   "_check": [
    "image rescaled 2.11x from native, so the rig match is less certain"
   ],
@@ -218,6 +228,7 @@
   "blurb": "The Pleiades are a family of young stars in Taurus, close enough for the brightest members to make a little cluster visible to the naked eye. A longer look shows something the eye usually misses: delicate blue wisps around the stars, with some strands looking almost brushed across the sky.\n\nThe wisps are dust, not gas glowing on its own. The cluster is passing through a cloud, and starlight scattered by its dust grains reaches us as a blue haze. The bright stars and the cloud look like one object here, but they are two things briefly sharing the same space.",
   "type": "",
   "label": "M45 Pleiades",
+  "last_capture": "2026-09-12",
   "distance_ly": "444",
   "distance_note": "136.2 pc from VLBI parallax; Melis et al. 2014, resolving the long-running disagreement with the Hipparcos value",
   "constellation": "Taurus",
@@ -226,6 +237,7 @@
  },
  {
   "label": "IC 2118 Witch Head",
+  "last_capture": "2025-12-18",
   "blurb": "This cloud in Eridanus has the sharp nose and chin of a face in profile. It doesn’t shine like a star or glow like the gas in many nebulae. Its light comes from Rigel, the bright blue star in Orion, which illuminates it from the side.\n\nThe blue is a clue: fine dust scatters shorter wavelengths of light more readily than longer ones. In other words, we see Rigel by reflection, even though the star itself is not the subject of the photograph. The same effect lets us trace a cloud that would otherwise be hard to see.",
   "scope": "RedCat 51",
   "camera": "ASI1600MM",
@@ -247,6 +259,7 @@
  },
  {
   "label": "NGC 2018 (LMC)",
+  "last_capture": "2026-04-14",
   "blurb": "NGC 2018 lies in the Large Magellanic Cloud, a satellite galaxy of the Milky Way. The red glow marks hydrogen gas lit by hot young stars. At first glance it looks like a soft wash of colour, but follow the brighter rims and you can see where the light picks out the edges of clouds.\n\nThe rounded blue-green bubble nearby offers a different view of what massive stars can do. Their winds can clear space around them and pile up gas into a shell. What looks like a neat ring from Earth is the bright edge of a much larger structure.",
   "scope": "200PDS",
   "camera": "ASI585MC",
@@ -269,6 +282,7 @@
  },
  {
   "label": "M1 Crab Nebula",
+  "last_capture": "2025-11-08",
   "scope": "200PDS",
   "camera": "ASI585MC",
   "blurb": "The Crab Nebula is what remains of a star whose explosion was recorded in 1054. For a time the new point of light could be seen even in daylight. Today, the outer strands in the picture trace gas flung outward by that blast, still expanding centuries after the event.\n\nThere is a second source of energy at work inside. The collapsed core is a pulsar, a neutron star that spins about thirty times every second. It drives a wind of charged particles that lights the smoother interior. The photograph shows both the debris of the explosion and the continuing influence of the star it left behind.",
@@ -285,6 +299,7 @@
  },
  {
   "label": "NGC 2070 Tarantula Nebula",
+  "last_capture": "2025-10-11",
   "blurb": "The Tarantula Nebula lies in the Large Magellanic Cloud, outside the Milky Way. Even from that distance it stands out as one of the great stellar nurseries of the Local Group. The curved ridges of light outline cavities in the cloud, where the youngest, hottest stars are blowing gas out of their surroundings.\n\nAt the heart of the nebula is R136, a tight cluster that contains some of the most massive stars known. Several weigh more than a hundred Suns. They burn their fuel quickly, so the nebula lets us see a particularly short, energetic stage in the life of stars.",
   "scope": "ASKAR 91F",
   "camera": "ASI585MC",
@@ -322,6 +337,7 @@
  },
  {
   "label": "NGC 2174 Monkey Head Nebula",
+  "last_capture": "2026-02-04",
   "scope": "ASKAR 91F",
   "camera": "ASI585MC",
   "blurb": "The Monkey Head Nebula in Orion is a place where stars are still forming. The intense light of young stars makes the surrounding gas glow and wears away the surface of the cloud. Look for the darker knots and pillars in the brighter gas.\n\nThey are denser regions that can hold out longer against the radiation and may shelter young stars we cannot see in visible light. Infrared observations can reveal some of those hidden stars. The nickname comes from the outline, but the small structures along its edges tell the more interesting story.",
@@ -338,6 +354,7 @@
  },
  {
   "label": "NGC 2237 Rosette Nebula",
+  "last_capture": "2026-02-04",
   "scope": "RedCat 51",
   "camera": "ASI1600MM",
   "blurb": "The Rosette is a broad cloud of glowing gas in Monoceros, with the young open cluster NGC 2244 at its heart. The ring of brighter material outlines a cavity carved by the cluster’s hottest stars. Their winds help clear gas from the centre, and their ultraviolet light makes the surrounding hydrogen glow.\n\nDense fingers and knots around the rim have resisted erosion longer than the thinner material around them. The flower-like outline is striking, but this is a three-dimensional cloud: the bright rim is partly a consequence of looking through its thicker edges.",
@@ -354,6 +371,7 @@
  },
  {
   "label": "NGC 2264 Cone Nebula",
+  "last_capture": "2025-12-02",
   "_check": [
    "image rescaled 1.41x from native, so the rig match is less certain"
   ],
@@ -373,6 +391,7 @@
  },
  {
   "label": "Sh2-308 Dolphin Head",
+  "last_capture": "2025-12-20",
   "blurb": "The Dolphin Head is a bubble around EZ Canis Majoris, an evolved Wolf–Rayet star in Canis Major. A fast wind from the star has pushed into older material around it, piling gas into a thin, expanding shell.\n\nThe outline can look brighter along the rim because our view passes through more of the emitting shell there than it does looking straight through the middle. Light from doubly ionised oxygen is especially conspicuous in parts of this nebula. The sharp curves are the boundaries of a stellar wind at work, not the wreckage of a supernova.",
   "scope": "RedCat 51",
   "camera": "ASI1600MM",
@@ -396,6 +415,7 @@
  },
  {
   "label": "IC 2177 Seagull Nebula",
+  "last_capture": "2026-05-05",
   "blurb": "The Seagull is a sprawling complex of glowing gas near the boundary of Monoceros and Canis Major. Its rounded head is known as Sharpless 2-292, while the much larger arcs that suggest wings are part of Sharpless 2-296.\n\nThe bright star HD 53367 helps light the gas in the head; ultraviolet light from hot stars ionises hydrogen, which then gives off light. The bird is a nickname for the arrangement of these separate structures in the sky. Following the wing-like arcs is a good way to appreciate how much farther the complex extends beyond its brightest patch.",
   "scope": "RedCat 61",
   "camera": "ASI1600MM",
@@ -412,6 +432,7 @@
  },
  {
   "label": "NGC 2359 Thor's Helmet",
+  "last_capture": "2025-11-27",
   "blurb": "Thor's Helmet is an emission nebula in Canis Major with a rounded shell and long extensions that suggest the wings of a helmet. Its sculptor is WR 7, a hot, evolved Wolf–Rayet star that is shedding material in a fast stellar wind.\n\nAs that wind runs into slower gas around the star, it sweeps the gas into a shell. The bubble is expanding into a patchy neighbourhood, which helps explain why it is neither smooth nor symmetrical. The round part and the irregular extensions are two ways to see what happens when a powerful wind meets uneven material.",
   "scope": "200PDS",
   "camera": "ASI585MC",
@@ -435,6 +456,7 @@
  },
  {
   "label": "NGC 2467 Skull and Crossbones",
+  "last_capture": "2026-03-11",
   "blurb": "NGC 2467 is a busy star-forming region in Puppis, nicknamed the Skull and Crossbones for its bright and dark shapes. Hot young stars light up the gas around them, while denser clumps of dust and gas stand in front of the glow like silhouettes.\n\nSome look like pillars because the exposed material around them has been worn away more quickly. The stars and clouds we see in this direction are not all at the same distance. The image is a useful reminder that a single striking shape on the sky can combine several layers along our line of sight.",
   "scope": "ASKAR 91F",
   "camera": "ASI585MC",
@@ -456,6 +478,7 @@
  },
  {
   "label": "Vela Supernova Remnant",
+  "last_capture": "2026-04-16",
   "blurb": "The scattered arcs in Vela are debris from a star that exploded roughly 11,000 years ago. The blast has since spread over a region of sky many times wider than the full Moon. Its outlines are brightest where the expanding shock meets denser gas and heats it enough to shine.\n\nThe explosion also left a pulsar, the compact core of the star. It spins about eleven times a second; its beams can sweep past Earth like a lighthouse. The thin luminous threads and the tiny spinning remnant are very different traces of the same event.",
   "scope": "Pentax 135mm",
   "camera": "ASI1600MM",
@@ -473,6 +496,7 @@
  },
  {
   "label": "NGC 2736 Pencil Nebula",
+  "last_capture": "2026-03-05",
   "scope": "ASKAR 91F",
   "camera": "ASI585MC",
   "blurb": "The Pencil Nebula is a thin-looking piece of the much larger Vela supernova remnant. It is not a narrow rod floating in space: the bright line is the edge of a sheet of gas. We see it almost side-on, so light from more of the sheet is packed into a thin strip in our view.\n\nThe gas glows where it is heated by the shock from the explosion of a star around 11,000 years ago. Follow the bright edge and it starts to look less like a straight pencil and more like a folded ribbon.",
@@ -489,6 +513,7 @@
  },
  {
   "label": "NGC 3293 Gem Cluster",
+  "last_capture": "2026-05-09",
   "type": "Open Cluster",
   "blurb": "The Gem Cluster is a young open cluster in Carina, a group of stars born from the same molecular cloud. Its tight grouping is speckled with hot blue stars, making the contrast with its prominent reddish star especially striking. Blue stars generally have hotter surfaces than red ones, but colour alone is not a measure of age.\n\nFor a cluster whose members formed around the same time, the differences tell us more about mass and how quickly stars change. The most massive stars use their fuel much faster than the Sun and can evolve while their lower-mass neighbours are still young.",
   "scope": "200PDS",
@@ -512,6 +537,7 @@
  },
  {
   "label": "NGC 3324 Gabriela Mistral",
+  "last_capture": "2026-06-03",
   "blurb": "NGC 3324 is a young cluster in the Gum 31 nebula, near the northwestern edge of the Carina Nebula complex. Radiation from hot stars illuminates and erodes the edge of a dense cloud there, producing a ragged wall that has earned comparisons with both cliffs and a human profile.\n\nThe ridgeline marks a change between a more exposed region of glowing gas and the cloud's denser interior. The James Webb Space Telescope's Cosmic Cliffs view explores a portion of this boundary, where it revealed jets from young stars that are difficult to see in visible light.",
   "scope": "200PDS",
   "camera": "ASI585MC",
@@ -534,6 +560,7 @@
  },
  {
   "label": "NGC 3372 Carina Nebula",
+  "last_capture": "2026-02-11",
   "blurb": "Carina is a vast nursery where hot young stars light up the gas they formed from. The bright clouds are broken by dark shapes, including the Keyhole. These are places where thicker dust blocks the light behind it. Along the edges, radiation and winds from nearby stars wear away the exposed material, leaving pillars and ridges.\n\nThe nebula also contains Eta Carinae, a massive pair of stars with a particularly turbulent history. In the 1840s it briefly became one of the brightest stars in the night sky. The material thrown off in that eruption still surrounds the pair.",
   "scope": "RedCat 51",
   "camera": "ASI1600MM",
@@ -556,6 +583,7 @@
  },
  {
   "label": "IC 2631 Chamaeleon Complex",
+  "last_capture": "2026-03-15",
   "blurb": "IC 2631 is part of the Chamaeleon I cloud, one of the closer regions where new stars are forming. The diffuse blue glow is not produced by the dust itself: it is light from the young star HD 97300 scattered by the dust around it.\n\nWhere the material is thick enough, the same cloud can turn dark by blocking the light behind it. Look for the transitions between the blue glow and those darker patches. Both reveal the dusty surroundings of young stars, but they show them by opposite effects.",
   "scope": "RedCat 61",
   "camera": "ASI1600MM",
@@ -572,6 +600,7 @@
  },
  {
   "label": "Gum 37 Tadpoles and Statue of Liberty (wide)",
+  "last_capture": "2026-06-23",
   "scope": "RedCat 61",
   "camera": "ASI1600MM",
   "blurb": "This wide view brings together two parts of Carina's star-forming landscape: the tadpole-like streamers near NGC 3572 and the area of NGC 3576 nicknamed the Statue of Liberty. Both owe their glow to hot young stars, but the resulting shapes vary with the density and arrangement of the original clouds.\n\nNarrow protrusions mark dense material that has resisted erosion, while more diffuse glow traces gas exposed to ultraviolet light. The two regions look close together in the sky; the wider perspective is useful for comparing their structures, not for assuming all the gas lies at the same distance from us.",
@@ -588,6 +617,7 @@
  },
  {
   "label": "NGC 3572 Gum 37 Southern Tadpoles",
+  "last_capture": "2026-04-16",
   "type": "Emission Nebula",
   "blurb": "In Carina, the young star cluster NGC 3572 sits amid glowing gas threaded with narrow, tadpole-like clouds. The dense heads can shield material behind them while radiation and winds from hot stars wear away their more exposed sides.\n\nThe tails are clues to how the surrounding cloud is being sculpted, though individual shapes need not all point in a single direction. Look for the contrast between the compact knots and the much smoother glow of the surrounding gas. The knots are not simply decorations on the nebula: they mark places where denser material has survived longer.",
   "scope": "200PDS",
@@ -612,6 +642,7 @@
  },
  {
   "label": "NGC 3572 / Gum 37",
+  "last_capture": "2026-04-16",
   "type": "Emission Nebula",
   "blurb": "Gum 37 is a cloud of glowing gas in Carina. A wider view makes it easier to see how the small, dark “tadpoles” fit into the cloud around NGC 3572. Look for the dense heads and the long tails trailing away from the young stars.\n\nTheir intense light heats and erodes the gas on the side that faces them, while the denser knots protect material behind them. The tails are a record of the direction the light is coming from, even though the cloud itself has no hard edge.",
   "scope": "200PDS",
@@ -632,6 +663,7 @@
  },
  {
   "label": "NGC 3576 Statue of Liberty",
+  "last_capture": "2025-12-17",
   "_check": [
    "image rescaled 2.00x from native, so the rig match is less certain"
   ],
@@ -656,6 +688,7 @@
  },
  {
   "label": "NGC 3628 Hamburger Galaxy",
+  "last_capture": "2026-04-19",
   "scope": "200PDS",
   "camera": "ASI585MC",
   "blurb": "NGC 3628 is a spiral galaxy in the Leo Triplet, alongside M65 and M66. It is seen almost edge-on, so its spiral arms are hard to distinguish and the dusty disc appears as a thick dark stripe across its starlight.\n\nThe edges of the disc flare and bend rather than forming a clean, straight line. That distortion, together with a much fainter tidal tail, is evidence of gravitational encounters in the group. The dust lane gives the galaxy its nickname; the warp is the feature that hints at its history.",
@@ -673,6 +706,7 @@
  },
  {
   "label": "IC 2944 Running Chicken",
+  "last_capture": "2026-05-05",
   "blurb": "The Running Chicken Nebula in Centaurus is a cloud of gas lit by young stars. Its nickname comes from a bird-like outline some observers see in the brighter material. Another detail worth looking for is the small dark shapes set against the glow.\n\nThese are dense knots of dust and gas, known as Thackeray’s Globules, seen in silhouette. The young stars nearby are steadily wearing away their surfaces with intense light. Some such knots can shelter developing stars, though it is not clear whether these particular ones will last long enough to do so.",
   "scope": "RedCat 61",
   "camera": "ASI1600MM",
@@ -694,6 +728,7 @@
  },
  {
   "label": "NGC 4038 Antennae Galaxies",
+  "last_capture": "2026-03-15",
   "_check": [
    "image rescaled 2.00x from native, so the rig match is less certain"
   ],
@@ -718,6 +753,7 @@
  },
  {
   "label": "Sandqvist 149 Dark Doodad",
+  "last_capture": "2026-04-26",
   "type": "Dark Nebula",
   "blurb": "The Dark Doodad is a long, narrow streak through the star fields of Musca. It looks like a tear in the sky, but it is a cloud in front of the stars, not a gap between them. Fine grains of dust in the cold molecular gas block much of the visible light behind the filament.\n\nThe edges are useful clues: where the cloud thins, more background stars show through. Filaments like this are common in molecular clouds and can concentrate the gas from which stars form, although not every dark strand is actively making stars.",
   "scope": "RedCat 61",
@@ -735,6 +771,7 @@
  },
  {
   "label": "M104 Sombrero Galaxy",
+  "last_capture": "2026-04-24",
   "blurb": "The Sombrero Galaxy in Virgo is easiest to recognise by its broad central glow and the remarkably sharp dark band across it. The band is not a separate object. It is the galaxy’s own dusty ring, seen almost edge-on and silhouetted against the starlight behind it.\n\nThe bright material above and below the band makes the central bulge look rounder than the thin disc around it. That combination of a prominent bulge and narrow disc is what gives M104 its hat-like profile, and it has made the galaxy an interesting case for classification.",
   "scope": "200PDS",
   "camera": "ASI585MC",
@@ -756,6 +793,7 @@
  },
  {
   "label": "NGC 5128 Centaurus A",
+  "last_capture": "2026-05-07",
   "blurb": "Centaurus A is a galaxy with two very different faces. Its broad, pale body looks smooth, but a thick, ragged band of dust cuts across the middle. The dust and gas are evidence of a past merger. Look along the lane for the contrast between clouds blocking older starlight and brighter patches where new stars are forming.\n\nThe centre holds a supermassive black hole. Material falling towards it powers jets that reach far beyond the visible galaxy. Those jets show up especially well in radio and X-ray observations, so this picture in visible light tells only part of the story.",
   "scope": "200PDS",
   "camera": "ASI585MC",
@@ -778,6 +816,7 @@
  },
  {
   "label": "M83 Southern Pinwheel",
+  "last_capture": "2026-04-18",
   "blurb": "M83 is a nearby spiral galaxy in Hydra, seen close to face-on. That angle makes it easy to follow the arms as they curl away from the brighter central region. The arms are places where new stars are forming: hot young stars contribute blue light, while glowing clouds of hydrogen mark concentrated sites of star birth.\n\nDust can also trace darker lanes along the arms. The core’s warmer glow comes in part from older stars. Several supernovae have been observed in M83, another sign of how quickly some of its massive stars live and die.",
   "scope": "200PDS",
   "camera": "ASI585MC",
@@ -800,6 +839,7 @@
  },
  {
   "label": "NGC 5367 / CG 12",
+  "last_capture": "2026-04-19",
   "blurb": "NGC 5367 is the reflection nebula in the head of Cometary Globule 12, a cloud in Centaurus. The word cometary describes the rounded head and tapering tail, not an object in motion across the Solar System. In the bright head, dust scatters light from nearby young stars.\n\nIn denser stretches, dust instead shows up by blocking light from stars farther away. That switch from luminous haze to dark silhouette helps trace the shape of the cloud. The head and tail are parts of the same structure, but how the globule acquired its shape is less certain.",
   "scope": "RedCat 61",
   "camera": "ASI1600MM",
@@ -851,6 +891,7 @@
   "blurb": "The delicate blue cloud belongs to the Rho Ophiuchi region, one of the nearest places where new stars are forming. Here, the colour comes from dust scattering light from nearby stars rather than from gas glowing on its own. Shorter, bluer wavelengths are scattered more readily, giving the cloud its cool colour.\n\nLook for the contrast between the glow and the darker lanes. They can both be made of dust: a layer lit from the side is visible by reflected light, while thicker material hides the stars behind it. The photograph shows both effects in the same part of the sky.",
   "type": "",
   "label": "IC 4601 Blue Reflection",
+  "last_capture": "2026-09-12",
   "distance_ly": "470",
   "distance_note": "Part of the Rho Ophiuchi / Upper Scorpius complex; Gaia distances to the association cluster near 140 pc",
   "constellation": "Scorpius",
@@ -859,6 +900,7 @@
  },
  {
   "label": "LDN 1688 Rho Ophiuchi Complex",
+  "last_capture": "2026-08-13",
   "blurb": "The Rho Ophiuchi complex is a nearby region where new stars are forming in clouds of gas and dust. Its variety comes partly from what the dust does to light. Thin dust can scatter starlight and glow blue, while thicker clouds hide background stars and leave dark lanes.\n\nElsewhere, ultraviolet radiation makes gas itself shine. The result is a field where brightness alone doesn't tell you whether you're seeing a star, dust reflecting light, or glowing gas. The globular cluster M4 lies in this wider patch of sky but is far behind the nearby cloud, not embedded in it.",
   "scope": "RedCat 61",
   "camera": "ASI2600MM",
@@ -881,6 +923,7 @@
  },
  {
   "label": "NGC 6164 Dragon's Egg",
+  "last_capture": "2026-04-16",
   "blurb": "The Dragon’s Egg is the emission nebula NGC 6164/6165 in Norma. Its two lobes give it a roughly hourglass-like shape, centred on the massive stellar pair HD 148937. The gas is material expelled from the system, not the remains of a star that went supernova.\n\nObservations suggest that there were once three stars and that two merged, leaving today’s pair and throwing off the gas now seen as the nebula. That is a leading explanation rather than a direct observation of the event. The lobes are the visible clues to a much less obvious history.",
   "scope": "200PDS",
   "camera": "ASI585MC",
@@ -904,6 +947,7 @@
  },
  {
   "label": "LDN 43 Cosmic Bat",
+  "last_capture": "2026-06-20",
   "blurb": "The Cosmic Bat is a dark molecular cloud in Ophiuchus. Its silhouette is not a hole in the star field: dust in the foreground absorbs and scatters the light of stars behind it.\n\nLess opaque stretches of the cloud let more of that light through, while nearby young stars illuminate some of the surrounding dust. The result is a useful contrast between dust seen in silhouette and dust seen by reflected light. The bat shape is a chance outline, but the materials are the raw ingredients of star formation.",
   "scope": "200PDS",
   "camera": "ASI585MC",
@@ -920,6 +964,7 @@
  },
  {
   "label": "NGC 6188 Fighting Dragons (SHO)",
+  "last_capture": "2026-06-23",
   "blurb": "NGC 6188 lies in Ara, along the boundary between a molecular cloud and gas lit by young stars in the Ara OB1 association. The rugged shapes that suggest fighting dragons are dense material seen against the brighter emission. Where less dense gas is eroded, stubborn ridges of dust and gas can be left standing.\n\nThe colours separate light from sulphur, hydrogen and oxygen, letting regions with different emission stand out rather than imitating the view through an eyepiece. Look for the changing edges of the dark ridges, where the bright gas makes their outlines easiest to follow.",
   "scope": "RedCat 61",
   "camera": "ASI1600MM",
@@ -942,6 +987,7 @@
  },
  {
   "label": "NGC 6188 Fighting Dragons (HOO)",
+  "last_capture": "2026-06-23",
   "blurb": "The Fighting Dragons trace the edge of a dense cloud in Ara, where young stars are changing the material they formed from. Their light makes the gas on the exposed side glow, while the thicker parts of the cloud resist being worn away.\n\nIn this view, the light emitted by hydrogen and oxygen highlights different parts of the boundary. Follow the brighter rims and then the fainter glow beyond them. The dragons are shapes we recognise in the picture, but the sharp edges tell a real story about where starlight meets cold gas.",
   "scope": "RedCat 61",
   "camera": "ASI1600MM",
@@ -965,6 +1011,7 @@
  },
  {
   "label": "SL 17 Fenrir (Sandqvist 17)",
+  "last_capture": "2026-07-04",
   "blurb": "The wolf-like shape of Sandqvist 17 is a dark cloud in Scorpius, seen against the glow of the nebula RCW 113. Its outline is visible because cold dust in the foreground blocks the light of hydrogen gas farther away.\n\nThe darker parts are not empty patches of sky: they are places where the dust keeps us from seeing what lies behind it. Look for the contrast along the edge of the silhouette. It is the bright background, rather than light from the wolf itself, that lets us trace the shape.",
   "scope": "200PDS",
   "camera": "ASI1600MM",
@@ -989,6 +1036,7 @@
  },
  {
   "label": "IC 4628 Prawn Nebula",
+  "last_capture": "2026-08-08",
   "blurb": "The Prawn Nebula is a sprawling cloud of glowing gas in Scorpius. Young, massive stars in its neighbourhood give off intense ultraviolet light, which energises the gas and makes it shine. Look for the thin rims and wisps against the broader glow.\n\nThey trace surfaces where that light meets uneven clumps of surrounding material. The nebula is large on the sky but faint across much of its area, so its shape is easier to see by following those edges than by looking for one clearly defined outline. The nickname hints at a shape rather than a sharp boundary.",
   "scope": "200PDS",
   "camera": "ASI1600MM",
@@ -1015,6 +1063,7 @@
   "blurb": "This view in Apus stacks two scenes along the same line of sight. IC 4633 is the spiral galaxy in the distance. The faint, smoky veil is much closer: dust in the Milky Way reflecting the combined light of many stars, rather than being lit by a brightly obvious star nearby.\n\nAstronomers call this faint foreground an integrated flux nebula. A useful way to read the photograph is to look for the organised shape of the spiral against the less orderly dust. The two overlap from Earth, but the clouds aren’t part of the distant galaxy.",
   "type": "",
   "label": "IC 4633 and the Apus IFN",
+  "last_capture": "2026-09-12",
   "distance_ly": "100,000,000",
   "distance_note": "IC 4633 itself; the integrated flux nebula in front of it lies only a few hundred light-years away, inside our own galaxy",
   "constellation": "Apus",
@@ -1023,6 +1072,7 @@
  },
  {
   "label": "NGC 6334 Cat's Paw Nebula",
+  "last_capture": "2026-07-12",
   "scope": "RedCat 61",
   "camera": "ASI585MC",
   "blurb": "The Cat’s Paw in Scorpius is a large, active region of star formation. Its rounded patches resemble the pads of a paw, but each is a pocket of gas lit by ultraviolet light from young, massive stars. Dust between the patches absorbs some of the glow and hides many of the stars still forming inside the cloud.\n\nA visible-light view therefore traces the glowing surfaces and the dark intervening material, rather than showing all the activity within. Infrared observations can see through more of that dust and reveal young stars that would otherwise go unnoticed.",
@@ -1039,6 +1089,7 @@
  },
  {
   "label": "NGC 6357 Lobster Nebula",
+  "last_capture": "2026-07-04",
   "blurb": "NGC 6357 is a sprawling nursery for young stars in Scorpius. One of its clusters, Pismis 24, contains unusually massive stars whose ultraviolet light makes surrounding gas glow. Their winds and radiation can clear hollows while denser pockets of gas and dust survive as ridges and pillars.\n\nThat juxtaposition gives the Lobster Nebula its jagged, almost carved appearance. A sharp boundary can mark the surface of a cloud being lit and worn away, rather than an abrupt end to the cloud itself. Beyond those bright edges, dust can still hide stars in the process of forming.",
   "scope": "ASKAR 91F",
   "camera": "ASI2600MC",
@@ -1055,6 +1106,7 @@
  },
  {
   "label": "M20 Trifid Nebula",
+  "last_capture": "2026-07-12",
   "blurb": "The Trifid Nebula in Sagittarius shows three different ways gas and dust interact with starlight. Hydrogen gives off light where hot young stars ionise it. Elsewhere, dust scatters starlight and can produce a blue reflection glow.\n\nThicker dust blocks light instead, making the dark lanes that divide the bright nebula into the three sections behind its name. Those lanes are not gaps in the cloud; they are some of its more opaque parts. The contrast between light made by gas, light reflected by dust and light hidden by dust is what makes M20 so distinctive.",
   "scope": "200PDS",
   "camera": "ASI1600MM",
@@ -1072,6 +1124,7 @@
  },
  {
   "label": "M8 Lagoon Nebula",
+  "last_capture": "2025-09-16",
   "blurb": "The Lagoon Nebula is a vast stellar nursery in Sagittarius. The dark streak that gives it its name is a lane of dust seen against brighter gas. Much of that gas glows because ultraviolet light from young, hot stars strips electrons from hydrogen; light is released as the electrons recombine.\n\nLook for the contrast between broad luminous clouds and small, sharply outlined knots. Some of the darkest knots are dense globules that can shelter very young stars. Near the intense central region, the hot star Herschel 36 lights the feature known as the Hourglass.",
   "scope": "ASKAR 91F",
   "camera": "ASI585MC",
@@ -1089,6 +1142,7 @@
  },
  {
   "label": "M8 Lagoon to NGC 6559 Chinese Dragon (wide)",
+  "last_capture": "2026-07-13",
   "scope": "ASKAR 91F",
   "camera": "ASI2600MC",
   "blurb": "The Lagoon Nebula and the much smaller NGC 6559 share a crowded stretch of the Milky Way in Sagittarius. The Lagoon is a large region of glowing hydrogen, crossed by dust that blocks the light behind it. NGC 6559 offers a more compact mix: some gas emits its own light, while nearby dust scatters starlight.\n\nA wide view makes it easier to compare those luminous patches with the dark lanes among them. The abundance of stars comes from looking along the Milky Way towards its centre, not from all the stars belonging to the same cloud.",
@@ -1106,6 +1160,7 @@
  },
  {
   "label": "NGC 6559 Chinese Dragon",
+  "last_capture": "2026-09-05",
   "blurb": "In NGC 6559, east of the Lagoon Nebula, different materials leave three very different signatures. Hydrogen gas gives off reddish light after being energised by young stars. Dust scatters starlight to produce the softer blue patches.\n\nThe thickest dust appears dark because it blocks light from behind. Follow the winding bands where the three meet and you can see why the field earned the name Chinese Dragon. It is not one object with a neatly defined outline, but a small piece of a much larger region of gas, dust and young stars in Sagittarius.",
   "scope": "ASKAR 91F",
   "camera": "ASI585MC",
@@ -1132,6 +1187,7 @@
   "blurb": "The Flaming Skull is the remains of a Sun-like star in Serpens. Near the end of its life, the star shed its outer layers and left behind a white dwarf, the small, hot core that still lights the gas around it. These shells often look round, but this one has been pulled out of shape.\n\nThe star is travelling through the thin gas between stars. The two kinds of material push against each other, leaving the cloud lopsided rather than neatly centred. Its faint rim and ragged interior are reminders that the space around a star is not quite empty.",
   "type": "",
   "label": "Sh2-68 Flaming Skull",
+  "last_capture": "2026-09-10",
   "distance_ly": "1,500",
   "distance_note": "PN G030.6+06.2. Distance poorly constrained; published values span roughly 1,000-2,300 ly",
   "constellation": "Serpens",
@@ -1139,6 +1195,7 @@
  },
  {
   "label": "NGC 6726 Anteater / R CrA",
+  "last_capture": "2026-04-24",
   "blurb": "The Corona Australis cloud is one of the nearest regions where stars are forming. In this part of the cloud, the bluish reflection nebula NGC 6726 shines by dust scattering starlight, rather than by hot gas producing light of its own.\n\nDark streaks show where thicker dust hides the background stars. Another nebula in the same region, NGC 6729, is associated with the variable young star R Coronae Australis. The area is a good example of how the same dust can look bright near a light source and dark when seen against distant stars.",
   "scope": "200PDS",
   "camera": "ASI585MC",
@@ -1160,6 +1217,7 @@
  },
  {
   "label": "NGC 6729 Corona Australis",
+  "last_capture": "2025-10-26",
   "blurb": "The dust clouds of Corona Australis look close together in this wide view, but the scene brings together very different distances. The glow around the young star R CrA is light scattered by nearby dust, part of a stellar nursery roughly 400 light-years away.\n\nFollow the glow outwards and it gives way to darker strands, where dust blocks light from behind it. The globular cluster NGC 6723 lies far beyond the cloud. Its tightly packed stars happen to share the same patch of sky, not the same neighbourhood in space.",
   "scope": "RedCat 51",
   "camera": "ASI1600MM",
@@ -1181,6 +1239,7 @@
  },
  {
   "label": "NGC 6744 Pavo Galaxy",
+  "last_capture": "2026-06-20",
   "blurb": "NGC 6744 is a spiral galaxy in Pavo whose broad shape looks remarkably like the Milky Way. The bright centre gives way to loose arms dotted with regions where new stars are forming. It is a useful change of perspective: we see our own galaxy from inside its disc, but here we can follow the spiral pattern from the outside.\n\nA small, distorted companion lies nearby. The pairing recalls the Milky Way and its Magellanic Clouds, even though the galaxies are not exact counterparts. NGC 6744 lies about 30 million light-years away.",
   "scope": "200PDS",
   "camera": "ASI585MC",
@@ -1197,6 +1256,7 @@
  },
  {
   "label": "Eagle Ray Nebula",
+  "last_capture": "2026-08-13",
   "code": "LBN 86 / Sh 2-63",
   "blurb": "The Eagle Ray Nebula, also catalogued as Sharpless 2-63, is a faint region against the crowded star fields of Sagittarius. The darker forms are interstellar dust seen against the light of more distant stars; where dust scatters nearby starlight rather than blocking it, it can show up as a softer glow.\n\nLook at the change in the background as the shape emerges from the star field. The outline is subtle, and the contrast between crowded patches of stars and the dust that hides them helps make the ray-like form visible.",
   "scope": "ASKAR 91F",
@@ -1214,6 +1274,7 @@
  },
  {
   "label": "NGC 6960 Veil Nebula",
+  "last_capture": "2026-08-08",
   "blurb": "NGC 6960 is the western part of the Veil Nebula, a vast remnant in Cygnus left by a star that exploded thousands of years ago. The blast wave is still travelling through surrounding gas. As shocked material cools, it radiates, making delicate-looking filaments that are very different from the long strands they resemble.\n\nMany are thin sheets whose glow looks strongest where we see the folds edge-on. Other arcs, fainter or more broken, belong to the same expanding remnant. The full Cygnus Loop covers roughly six full-Moon diameters, so a close view shows just a piece of a much larger structure.",
   "scope": "RedCat 61",
   "camera": "ASI2600MC",
@@ -1230,6 +1291,7 @@
  },
  {
   "label": "NGC 7293 Helix Nebula",
+  "last_capture": "2025-09-23",
   "blurb": "The Helix Nebula is the glowing envelope shed by a dying Sun-like star. At its centre is a white dwarf, the exposed core, whose ultraviolet radiation still lights up the gas that the star lost. The bright rings and faint outer material can look like a flat bull's-eye, but they are different layers of a three-dimensional structure.\n\nDense pockets of gas in the inner region have tails pointing away from the central star. Known as cometary knots because of their shape, they show how some parts of the old stellar envelope survive longer as radiation and winds reshape it.",
   "scope": "ASKAR 91F",
   "camera": "ASI585MC",
@@ -1289,6 +1351,7 @@
  },
  {
   "label": "east veil",
+  "last_capture": "2026-09-20",
   "scope": "ASKAR 91F",
   "camera": "ASI2600MC",
   "filters": "Ha/OIII (OSC dualband, SVBONY SV220)",
@@ -1305,6 +1368,7 @@
  },
  {
   "label": "zeta 134 NX lh",
+  "last_capture": "2026-09-06",
   "scope": "ASKAR 91F",
   "camera": "ASI2600MC",
   "filters": "Ha/OIII (OSC dualband, SVBONY SV220)",
@@ -1321,6 +1385,7 @@
  },
  {
   "label": "lagoon LH",
+  "last_capture": "2026-09-16",
   "scope": "ASKAR 91F",
   "camera": "ASI2600MC",
   "filters": "Ha/OIII/SII (SHO, SV220 + SV227)",
@@ -1339,6 +1404,7 @@
  },
  {
   "label": "ngc6618 swan 121",
+  "last_capture": "2026-08-07",
   "scope": "ASKAR 91F",
   "camera": "ASI585MC",
   "filters": "Ha/OIII (OSC dualband)",
@@ -1355,6 +1421,7 @@
  },
  {
   "label": "Grus 167 NX LH",
+  "last_capture": "2026-09-05",
   "scope": "ASKAR 91F",
   "camera": "ASI2600MC",
   "filters": "None (OSC broadband)",
@@ -1372,6 +1439,7 @@
  },
  {
   "label": "ngc613 291 nx",
+  "last_capture": "2026-10-11",
   "scope": "200PDS",
   "camera": "ASI585MC",
   "filters": "None (OSC broadband)",
@@ -1389,6 +1457,7 @@
  },
  {
   "label": "Henize 70",
+  "last_capture": "2026-10-23",
   "scope": "200PDS",
   "camera": "ASI585MC",
   "filters": "Ha/OIII (ALP-T)",
@@ -1406,6 +1475,7 @@
  },
  {
   "label": "NGC 6888 Crescent Nebula",
+  "last_capture": "2026-08-08",
   "name": "Crescent Nebula (NGC 6888) — The Wind-Blown Bubble Around a Wolf-Rayet Star",
   "blurb": "The Crescent Nebula, NGC 6888, is a shell of glowing gas in the constellation Cygnus, about 4,500 light-years away and roughly 20 to 25 light-years across. A single star blew it: WR 136, a Wolf-Rayet star that began with 25 to 40 times the mass of the Sun and now throws off a wind at around 1,800 kilometres per second. That fast wind is ploughing into the slower wind the star shed earlier as a red supergiant, piling the gas into a shell, while shocks and the star's ultraviolet light make it glow. Chandra X-ray observations show gas inside the bubble heated to millions of degrees, and the nebula's nitrogen and oxygen carry the mark of material processed in the star's core. WR 136 is expected to end its life as a supernova. William Herschel found the nebula in 1792.",
   "type": "Emission Nebula",
@@ -1443,6 +1513,7 @@
  },
  {
   "label": "M78 (NGC 2068)",
+  "last_capture": "2026-11-08",
   "name": "M 78 (NGC 2068) — A Reflection Nebula in Orion, Lit by Two Young Stars",
   "blurb": "M 78 is one of the brightest reflection nebulae in the sky, about 1,350 light-years away in Orion. It makes no light of its own. It is a cloud of fine dust, and it shines because two young, hot B-type stars at its heart, HD 38563 A and B, scatter their blue-white light off the grains. This wide view shows the bright blue-white glow of M 78 and its neighbour at the centre, threaded with near-black dust lanes, a dark spiky dust cloud off to the upper right, and a pink glow of hydrogen gas from the wider Orion complex along the left edge. It is my first finished image from the Nebula Nest, my remote rig.\n\nI captured this over four nights in November 2026, for about 15.7 hours of exposure.\n\nA calibrated FITS stack is available at https://astrophotomarket.com/en/author/wade-tubman, free to download if you’d like to process it yourself.",
   "type": "Reflection Nebula",
@@ -1462,6 +1533,7 @@
  },
  {
   "label": "NGC 1097",
+  "last_capture": "2026-11-08",
   "name": "NGC 1097 (Caldwell 67) — A Barred Spiral Galaxy in Fornax",
   "blurb": "NGC 1097 is a barred spiral galaxy about 45 million light-years away in the southern constellation of Fornax, roughly 9 by 6 arcminutes across and around magnitude 10. William Herschel found it on 9 October 1790. A bright bar of stars cuts across its core and funnels gas inward, feeding a ring of star formation about 5,000 light-years across that circles the centre. At the very heart sits a supermassive black hole about 140 million times the mass of the Sun, which makes NGC 1097 a Seyfert galaxy, although its nucleus is only weakly active at present. A small companion, the dwarf elliptical NGC 1097A, orbits about 42,000 light-years from the centre; it is the small yellow glow at the upper right of the frame.\n\nThose features once called jets are four faint, narrow streams of stars, radiating in an X from the galaxy. They are not jets from the black hole: they are tidal debris, the remains of a dwarf galaxy that NGC 1097 has been tearing apart. The brightest of them, R1, runs northeast and bends at a right angle — the “dog-leg” — about 13 arcminutes out, where a small remnant of the swallowed dwarf still sits. A faint linear glow in the upper left of this frame follows the path of that stream.",
   "type": "Barred Spiral Galaxy",
@@ -1481,6 +1553,7 @@
  },
  {
   "label": "NGC 1532",
+  "last_capture": "2026-11-05",
   "name": "NGC 1532 (+ NGC 1531) — An Edge-On Spiral and Its Dwarf Companion in Eridanus",
   "blurb": "NGC 1532, also known as Haley's Coronet, is a barred spiral galaxy in the southern constellation of Eridanus, seen edge-on from Earth, about 55 million light-years away. It measures roughly 12.6 by 3.3 arcminutes and shines at around magnitude 10.7. James Dunlop found it on 29 October 1826. It is locked in a slow gravitational dance with a small dwarf galaxy, NGC 1531, which sits right beside its disc — the small yellowish glow just below the core in this frame. Tidal forces from the encounter lift part of NGC 1532's disc above its plane, a bridge of gas and dust links the pair, and the meeting has set off bursts of star formation in both. The two are bound together and are expected to merge eventually, with NGC 1532 absorbing its smaller neighbour. The faint elongated galaxy at the upper right is ESO 359-G29, and a smaller lenticular, IC 2041, sits below the disc to the right.",
   "type": "Barred Spiral Galaxy",
@@ -1500,6 +1573,7 @@
  },
  {
   "label": "M74 Phantom Galaxy",
+  "last_capture": "2026-11-08",
   "name": "M 74 (NGC 628) — The Phantom Galaxy, a Grand Design Spiral in Pisces",
   "blurb": "M 74, also catalogued as NGC 628 and nicknamed the Phantom Galaxy, is a face-on spiral galaxy in the constellation of Pisces, about 30 million light-years away. It measures about 10.5 by 9.5 arcminutes, around a third of the width of the full Moon, and is roughly 85,000 light-years across. Pierre Méchain discovered it in 1780 and Charles Messier added it to his catalogue as number 74. Its two clean, sweeping spiral arms make it a textbook “grand design” spiral. The blue arms are packed with young, hot stars, and the pink knots strung along them are clouds of glowing hydrogen gas lit by newborn stars. Several supernovae have been seen in it, including ones in 2002, 2003, 2013 and 2019.\n\nThis face-on spiral fills only a quarter of the frame, set in a field full of faint background galaxies.",
   "type": "Spiral Galaxy",
@@ -1519,6 +1593,7 @@
  },
  {
   "label": "NGC 6752",
+  "last_capture": "2026-11-08",
   "name": "NGC 6752 (Caldwell 93) — The Great Peacock Globular Cluster in Pavo",
   "blurb": "NGC 6752, also known as the Great Peacock and Caldwell 93, is a globular cluster in the southern constellation of Pavo, the Peacock, about 13,000 light-years away. It is the fourth-brightest globular cluster in the sky, after Omega Centauri, 47 Tucanae and Messier 22, and at magnitude 5.4 it can be seen with the unaided eye from a dark site. James Dunlop found it on 30 June 1826 from Parramatta, New South Wales. More than 100,000 stars, nearly 12 billion years old, are bound together in a ball about 100 light-years across. The core is tightly compressed — a sign that the cluster has undergone core collapse — and in this frame it blazes almost like a single light, then resolves into a rich swarm of individual stars that thin toward the edge of the field. A few faint background galaxies peek through the star field.",
   "type": "Globular Cluster",
@@ -1538,6 +1613,7 @@
  },
  {
   "label": "NGC 1433",
+  "last_capture": "2026-11-17",
   "name": "NGC 1433 — A Barred Spiral Galaxy in Horologium, with Supernova SN 2026ahvu",
   "blurb": "NGC 1433 is a barred spiral galaxy in the southern constellation of Horologium, the Clock, about 50 million light-years away. James Dunlop found it on 28 September 1826 from Parramatta, New South Wales. A bright bar of stars runs through its core, and the galaxy is a classic double-ring spiral: an inner ring of star formation around the bar, and a fainter outer ring. It is also a Seyfert galaxy, with an active nucleus.\n\nThe bluish star just above and to the right of the core, on the inner ring, is supernova SN 2026ahvu. It was discovered on 2 November 2026 by ATLAS, the Asteroid Terrestrial-impact Last Alert System, and brightened from magnitude 17 to 13.5 within a few days. It is a Type Ia supernova: in a binary system, a white dwarf draws in material until it passes the Chandrasekhar limit of about 1.44 times the mass of the Sun, or two white dwarfs merge, and the star is destroyed in the explosion. Type Ia supernovae are used as standard candles for the cosmic distance ladder, the scale by which astronomers measure the universe. This one is close enough, and was caught early enough, for detailed study, and it will fade over the months ahead.",
   "type": "Barred Spiral Galaxy",
@@ -1556,6 +1632,7 @@
  },
  {
   "label": "M33 Triangulum Galaxy",
+  "last_capture": "2026-11-08",
   "name": "M 33 (NGC 598) — The Triangulum Galaxy",
   "blurb": "Triangulum is the third-largest galaxy in the Local Group, after Andromeda and the Milky Way. Its light takes about three million years to reach us. We see the disc nearly face-on, so you can follow its loose spiral arms away from the centre. Blue patches mark groups of young stars; pink knots are clouds of hydrogen glowing in their light.\n\nLook just above and right of the centre for NGC 604, the brightest pink patch. This stellar nursery stretches nearly 1,500 light-years across. The young stars inside are not just lighting the cloud: their winds are carving cavities in it.",
   "type": "Spiral Galaxy",
@@ -1575,6 +1652,8 @@
  },
  {
   "label": "NGC 1360 Robin's Egg Nebula",
+  "last_capture": "2026-09-29",
+  "scope": "200PDS",
   "name": "NGC 1360 (Robin’s Egg Nebula)",
   "blurb": "The Robin’s Egg Nebula is a cloud of gas in the southern constellation of Fornax, about 1,400 light-years away. It’s called a planetary nebula because objects like this looked like little planetary discs through early telescopes, not because planets formed it. The gas was shed by a dying star, and glowing oxygen gives the oval its blue-green colour.\n\nLook beyond the bright shell for the little red knots at lower right and the much fainter ones at upper left. Inside the shell, the bright point near the centre hides a pair of stars that orbit each other roughly every five months. The twelve hours of exposure reveal both the mottled texture inside the oval and the faint knots beyond it.",
   "type": "Planetary Nebula",

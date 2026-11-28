@@ -2,6 +2,10 @@
 
 Gallery versions are the number in the page footer. Releases before 0.15 were not logged here.
 
+## 0.34 — 2026-11-28
+- Sort subjects by their latest raw capture night when known, or their latest recorded capture month otherwise. Visible capture dates remain month-only.
+- Record the 200PDS telescope for the Robin’s Egg Nebula.
+
 ## 0.33 — 2026-11-21
 - Add four-part spoken narration to the Great Peacock Cluster and NGC 1433.
 

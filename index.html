@@ -443,7 +443,7 @@ dd .pl:hover{color:var(--hot); text-decoration-color:var(--hot)}
   <div id="chips"></div>
   <button id="seek" type="button" aria-label="Search" title="Search">⌕</button>
   <select id="sort" aria-label="Sort by">
-    <option value="date">Capture date</option>
+    <option value="date">Last capture</option>
     <option value="ra">Sky position</option>
     <option value="name">Name</option>
     <option value="distance">Distance</option>
@@ -463,7 +463,7 @@ dd .pl:hover{color:var(--hot); text-decoration-color:var(--hot)}
   <p>Images © Wade Tubman. All rights reserved.</p>
   <p><button id="creditsbtn" type="button">Portrait and chart credits</button></p>
   <p style="font-family:var(--mono);font-size:11px;opacity:.6;margin-top:26px">
-    v0.33 · built with Claude
+    v0.34 · built with Claude
   </p>
   <p style="color:var(--dim);margin-bottom:6px">Also find my work at</p>
   <p>
@@ -572,7 +572,14 @@ function captureInfo(raw, nearNewMoon=false, approximate=false){
   const end=sameMonth ? "" : join+CAPTURE_MONTHS[last.month]+" "+last.year;
   const notes=[nearNewMoon ? "near new moon" : "", approximate ? "approx." : ""].filter(Boolean);
   return {label:start+end+(notes.length ? " ("+notes.join(", ")+")" : ""),
-          year:String(first.year), at:Date.UTC(first.year,first.month,1)};
+          year:String(first.year), at:Date.UTC(last.year,last.month,1)};
+}
+
+// Use exact raw nights for sorting only; the detail view keeps month-level labels.
+function lastCaptureTime(raw, fallback){
+  if(typeof raw !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(raw)) return fallback;
+  const time = Date.parse(raw + "T00:00:00Z");
+  return Number.isFinite(time) && new Date(time).toISOString().slice(0,10) === raw ? time : fallback;
 }
 
 function fmtDist(v){
@@ -698,7 +705,7 @@ async function boot(){
       nights:        ov.nights        ?? null,
       captured:      capture.label,
       captureYear:   capture.year,
-      capturedAt:    capture.at,
+      capturedAt:    lastCaptureTime(ov.last_capture, capture.at),
       astrobin:      ov.astrobin      ?? null,
       telescopius:   ov.telescopius   ?? null,
       fits:          ov.amp_id && ov.amp_slug
@@ -731,6 +738,7 @@ async function boot(){
   TARGETS = [...byKey.values()].map(list => {
     list.sort((a,b) => (b.lead - a.lead) || (when(b) - when(a)));
     list.forEach(v => { v.leadOf = list[0]; });
+    list[0].lastCaptureAt = Math.max(...list.map(when));
     list[0].versions = list;
     return list[0];
   });
@@ -834,7 +842,7 @@ function render(){
     distance: i => D(i),
     fov:      i => i.fov_w_deg * i.fov_h_deg,
     hours:    i => i.hours || 0,
-    date:     i => i.capturedAt ?? -Infinity,   // undated sort to one end
+    date:     i => i.lastCaptureAt,             // latest night across all versions
     likes:    i => i.favourites + i.downloads
   }[s];
 
