@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "label": "LDN 1622 (Boogeyman Nebula)",
+  "image_id": "ldn1622_boogeyman_nebula",
+  "captured": "2026-11",
+  "status": "draft",
+  "spoken_script": {
+    "intro": "That dark figure in Orion is the Boogeyman Nebula, also known as L D N sixteen twenty-two. It’s about fourteen hundred light years away. The red glow behind it comes from Barnard’s Loop, a vast arc of hydrogen gas that curves around Orion’s Belt and Sword.",
+    "discoverer": "The L D N in its name stands for Lynds’ Dark Nebula. In nineteen sixty-two, astronomer Beverly Lynds published a catalogue of dark clouds she’d traced on photographic plates. Instead of looking for something bright, she looked for patches where dust seemed to blot out the stars.",
+    "science": "In the upper right, there’s a small bright knot where dust scatters the light of a nearby star. The black lanes do the opposite: they hide the light behind them. Yet stars are being born inside that darkness. Spitzer’s infrared camera could see young stars that visible light never revealed. From edge to edge, this image covers more than four full Moons.",
+    "scope": "This target was shot at Nebula Nest in Victoria over six nights in November 2026, with my Askar ninety-one F. The final image combines three hundred and four five-minute exposures. That’s twenty-five hours and twenty minutes, enough to show the faint red glow and the thin dust lanes without losing the dark silhouette."
+  }
+}
