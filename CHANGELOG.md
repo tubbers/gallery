@@ -2,6 +2,9 @@
 
 Gallery versions are the number in the page footer. Releases before 0.15 were not logged here.
 
+## 0.35 — 2026-11-30
+- Add the Cosmic Reef (NGC 2020 and NGC 2014), with a link to Hubble’s 30th anniversary portrait.
+
 ## 0.34 — 2026-11-28
 - Sort subjects by their latest raw capture night when known, or their latest recorded capture month otherwise. Visible capture dates remain month-only.
 - Record the 200PDS telescope for the Robin’s Egg Nebula.

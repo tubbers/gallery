@@ -463,7 +463,7 @@ dd .pl:hover{color:var(--hot); text-decoration-color:var(--hot)}
   <p>Images © Wade Tubman. All rights reserved.</p>
   <p><button id="creditsbtn" type="button">Portrait and chart credits</button></p>
   <p style="font-family:var(--mono);font-size:11px;opacity:.6;margin-top:26px">
-    v0.34 · built with Claude
+    v0.35 · built with Claude
   </p>
   <p style="color:var(--dim);margin-bottom:6px">Also find my work at</p>
   <p>
@@ -706,6 +706,7 @@ async function boot(){
       captured:      capture.label,
       captureYear:   capture.year,
       capturedAt:    lastCaptureTime(ov.last_capture, capture.at),
+      hubbleStory:   /^https:\/\/esahubble\.org\/news\/heic[0-9]+\/$/.test(ov.hubble_story || "") ? ov.hubble_story : null,
       astrobin:      ov.astrobin      ?? null,
       telescopius:   ov.telescopius   ?? null,
       fits:          ov.amp_id && ov.amp_slug
@@ -1009,7 +1010,8 @@ function show(it){
 
   const links = [
     ["AstroBin",    im.astrobin],
-    ["Telescopius", im.telescopius]
+    ["Telescopius", im.telescopius],
+    ["Hubble’s Cosmic Reef", im.hubbleStory]
   ].filter(l => l[1]);
 
   const AUTHOR = "https://astrophotomarket.com/en/author/wade-tubman";

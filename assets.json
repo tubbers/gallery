@@ -3322,6 +3322,34 @@
      }
     ]
    }
+  },
+  "NGC 2020 and NGC 2014 (Cosmic Reef)": {
+   "constellation": "Dorado",
+   "person": "John Herschel",
+   "year": 1836,
+   "narration": {
+    "image_id": "ngc2020_cosmic_reef",
+    "voice": "Google TTS en-AU-Chirp3-HD-Callirrhoe",
+    "parts": [
+     {
+      "file": "audio/ngc2020_cosmic_reef_01_intro.mp3",
+      "show": "constellation"
+     },
+     {
+      "file": "audio/ngc2020_cosmic_reef_02_discoverer.mp3",
+      "show": "discoverer"
+     },
+     {
+      "file": "audio/ngc2020_cosmic_reef_03_science.mp3",
+      "show": "moon",
+      "hold_s": 4
+     },
+     {
+      "file": "audio/ngc2020_cosmic_reef_04_scope.mp3",
+      "show": "scope"
+     }
+    ]
+   }
   }
  }
 }

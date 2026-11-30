@@ -1664,5 +1664,26 @@
   "distance_ly": "1,400",
   "distance_note": "About 421 parsecs (Miszalski et al. 2018); estimates vary.",
   "discovered_by": "Recorded by Friedrich Winnecke, 1868; independently seen by other observers."
+ },
+ {
+   "label": "NGC 2020 and NGC 2014 (Cosmic Reef)",
+   "name": "The Cosmic Reef",
+   "code": "NGC 2020 / NGC 2014",
+   "type": "Emission Nebula",
+   "constellation": "Dorado",
+   "blurb": "Two very different stellar nurseries share this frame in Dorado, some 163,000 light-years away in the Large Magellanic Cloud. On the left, the young stars inside NGC 2014 light up a vast cloud of hydrogen. Their winds hollow out cavities in the gas, leaving bright red rims where it piles up. Just above and to the right of that cloud is NGC 2020, the much smaller blue ring. A single ageing Wolf–Rayet star has blown off its outer layers, sweeping the gas into a shell that glows with oxygen.\n\nJohn Herschel recorded the blue nebula in 1836. Nearly two centuries later, Hubble chose the pair for its 30th anniversary portrait in 2020, nicknaming it the Cosmic Reef because the luminous clouds looked like an underwater landscape. Look for the fine threads across the red cloud and the thin inner edge of the blue ring. This wider view shows how much glowing gas surrounds the famous pair.",
+   "scope": "200PDS",
+   "camera": "ASI585MC",
+   "filters": "Antlia ALP-T 3 nm (Hα + O III)",
+   "location": "Willoughby, Sydney",
+   "bortle": 7,
+   "hours": 14.33,
+   "nights": 3,
+   "captured": "2026-10-28 to 2026-11-17",
+   "last_capture": "2026-11-17",
+   "distance_ly": "163,000",
+   "distance_note": "Approximate distance to the Large Magellanic Cloud.",
+   "discovered_by": "John Herschel (NGC 2020, 1836)",
+   "hubble_story": "https://esahubble.org/news/heic2007/"
  }
 ]
