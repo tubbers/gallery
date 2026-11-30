@@ -3378,6 +3378,34 @@
      }
     ]
    }
+  },
+  "NGC 1316 (Fornax A)": {
+   "constellation": "Fornax",
+   "person": "James Dunlop",
+   "year": 1826,
+   "narration": {
+    "image_id": "ngc1316_fornax_a",
+    "voice": "Google TTS en-AU-Chirp3-HD-Callirrhoe",
+    "parts": [
+     {
+      "file": "audio/ngc1316_fornax_a_01_intro.mp3",
+      "show": "constellation"
+     },
+     {
+      "file": "audio/ngc1316_fornax_a_02_discoverer.mp3",
+      "show": "discoverer"
+     },
+     {
+      "file": "audio/ngc1316_fornax_a_03_science.mp3",
+      "show": "moon",
+      "hold_s": 4
+     },
+     {
+      "file": "audio/ngc1316_fornax_a_04_scope.mp3",
+      "show": "scope"
+     }
+    ]
+   }
   }
  }
 }
