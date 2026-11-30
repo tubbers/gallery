@@ -3350,6 +3350,34 @@
      }
     ]
    }
+  },
+  "LDN 1622 (Boogeyman Nebula)": {
+   "constellation": "Orion",
+   "person": "Beverly Lynds",
+   "year": 1962,
+   "narration": {
+    "image_id": "ldn1622_boogeyman_nebula",
+    "voice": "Google TTS en-AU-Chirp3-HD-Callirrhoe",
+    "parts": [
+     {
+      "file": "audio/ldn1622_boogeyman_nebula_01_intro.mp3",
+      "show": "constellation"
+     },
+     {
+      "file": "audio/ldn1622_boogeyman_nebula_02_discoverer.mp3",
+      "show": "discoverer"
+     },
+     {
+      "file": "audio/ldn1622_boogeyman_nebula_03_science.mp3",
+      "show": "moon",
+      "hold_s": 4
+     },
+     {
+      "file": "audio/ldn1622_boogeyman_nebula_04_scope.mp3",
+      "show": "scope"
+     }
+    ]
+   }
   }
  }
 }
