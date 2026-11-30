@@ -1713,5 +1713,24 @@
    "subs_used": 304,
    "fits": "https://astrophotomarket.com/en/author/wade-tubman",
    "support_url": "https://ko-fi.com/tubby200"
+ },
+ {
+   "label": "NGC 1316 (Fornax A)",
+   "name": "Fornax A",
+   "code": "NGC 1316",
+   "type": "Lenticular Galaxy",
+   "constellation": "Fornax",
+   "distance_ly": "60,000,000",
+   "distance_note": "ESO gives about 60 million light-years; a Hubble release gives about 75 million.",
+   "discovered_by": "James Dunlop, 1826 (Parramatta, near Sydney)",
+   "site": "nebula-nest",
+   "location": "Nebula Nest, Vic",
+   "bortle": 1,
+   "hours": 25.65,
+   "nights": 10,
+   "captured": "2026-11",
+   "sub_seconds": 180,
+   "subs_used": 513,
+   "blurb": "At first glance, Fornax A looks like a smooth oval of starlight. Look around its bright centre and the picture changes: broad, faint arcs curl through the outer halo, and dark dust threads through the core. Those features are evidence of past galaxy mergers. A major merger with a gas-rich galaxy may have happened about three billion years ago. The small spiral immediately to the left is its neighbour NGC 1317. The name Fornax A comes from the galaxy’s powerful radio emission; the vast radio lobes aren’t visible in this optical image.\n\nThis target was shot at Nebula Nest in Victoria over ten nights in November 2026. The final image combines 513 three-minute exposures, for 25 hours and 39 minutes under a Bortle 1 sky."
  }
 ]
