@@ -1685,5 +1685,33 @@
    "distance_note": "Approximate distance to the Large Magellanic Cloud.",
    "discovered_by": "John Herschel (NGC 2020, 1836)",
    "hubble_story": "https://esahubble.org/news/heic2007/"
+ },
+ {
+   "label": "LDN 1622 (Boogeyman Nebula)",
+   "name": "The Boogeyman Nebula",
+   "code": "LDN 1622",
+   "type": "Dark Nebula",
+   "constellation": "Orion",
+   "blurb": "The Boogeyman Nebula is a cloud of cold dust in Orion. Its dark lanes block the light behind them, silhouetting the cloud against the red hydrogen glow of Barnard’s Loop, the great arc that curves around Orion’s Belt and Sword. Near the upper right, the reflection nebula vdB 62 shines by scattering starlight. Spitzer’s infrared images revealed young stars forming inside dust too thick for visible light to penetrate.\n\nThis target was shot over six nights from Nebula Nest in Victoria. The final image combines 304 five-minute exposures, for 25 hours and 20 minutes under a Bortle 1 sky. The long integration brings out the faint red glow and thin dust lanes without lifting the darkest cores.",
+   "site": "nebula-nest",
+   "scope": "ASKAR 91F",
+   "camera": "ASI2600MC Pro",
+   "filters": "None (OSC broadband)",
+   "mount": "Sky-Watcher HEQ5 Pro",
+   "control": "ASIAIR",
+   "location": "Nebula Nest, Vic",
+   "bortle": 1,
+   "hours": 25.33,
+   "nights": 6,
+   "captured": "2026-11-10 to 2026-11-17",
+   "last_capture": "2026-11-17",
+   "distance_ly": "1,360",
+   "distance_note": "A 2020 dust-distance study estimated 418 parsecs (about 1,360 light-years); NASA’s Astronomy Picture of the Day gives a rough estimate of 1,500 light-years.",
+   "discovered_by": "Catalogued by Beverly Lynds in 1962",
+   "sub_seconds": 300,
+   "subs_captured": 325,
+   "subs_used": 304,
+   "fits": "https://astrophotomarket.com/en/author/wade-tubman",
+   "support_url": "https://ko-fi.com/tubby200"
  }
 ]
